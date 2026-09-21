@@ -1,32 +1,12 @@
-# React + TypeScript + Vite
+# More passion
+> *Born for more*
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Our project was created with everyone in mind who is searching for meaning in life or feels ashamed of what they do. Do you have interests, but no one to share them with? Are you still looking for your passion and have no idea what to do with yourself? Or maybe you want to discover something new, but have no idea where to look? We are here for you!
 
-Currently, two official plugins are available:
+We are a close-knit team consisting of a group of five school friends united by a common mission. Each of us has unique passions that inspired the creation of this project.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+We noticed that more and more people spend most of their free time glued to phone screens. Because of this, many young people find it difficult to find something that truly interests them and motivates them to take action. Boredom, lack of motivation, a sense of being lost, and even trouble meeting new people and building relationships often follow.
 
-## React Compiler
+That is why we created More Passion. We want to show that there are countless opportunities waiting to be discovered beyond the phone screen. Through our project, we want to inspire people to try new things, develop their interests, and step out of their comfort zones. We believe that everyone can find something that hooks them, gives them energy, and allows them to meet people with similar interests.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+We don't want to tell young people how to live. We want to show them different possibilities and prove that a single passion can truly change a lot.
