@@ -1,9 +1,9 @@
 <div align="center">
 <picture>
-<!-- If theme is dark, displays logo for dark theme (dark_logo_nobg.png) -->
-<source media="(prefers-color-scheme: light)" srcset="assets/logo/light_logo_nobg.png">
+<!-- If theme is light, displays logo for light theme (dark_logo_nobg.png) -->
+<source media="(prefers-color-scheme: light)" srcset="assets/logo/dark_logo_nobg.png">
 <!-- If theme is dark, displays logo for dark theme (light_logo_nobg.png) -->
-<source media="(prefers-color-scheme: dark)" srcset="assets/logo/dark_logo_nobg.png">
+<source media="(prefers-color-scheme: dark)" srcset="assets/logo/light_logo_nobg.png">
 <!-- Fallback image (light_logo.png) -->
 <img src="assets/logo/light_logo.png" alt="Project Logo" width="256">
 </picture>
