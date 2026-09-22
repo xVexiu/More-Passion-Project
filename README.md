@@ -11,6 +11,8 @@
 <br>
 <br>
 
+# About project
+
 Our project was created with everyone in mind who is searching for meaning in life or feels ashamed of what they do. Do you have interests, but no one to share them with? Are you still looking for your passion and have no idea what to do with yourself? Or maybe you want to discover something new, but have no idea where to look? We are here for you!
 
 We are a close-knit team consisting of a group of five school friends united by a common mission. Each of us has unique passions that inspired the creation of this project.
@@ -20,6 +22,35 @@ We noticed that more and more people spend most of their free time glued to phon
 That is why we created More Passion. We want to show that there are countless opportunities waiting to be discovered beyond the phone screen. Through our project, we want to inspire people to try new things, develop their interests, and step out of their comfort zones. We believe that everyone can find something that hooks them, gives them energy, and allows them to meet people with similar interests.
 
 We don't want to tell young people how to live. We want to show them different possibilities and prove that a single passion can truly change a lot.
+<br>
+<br>
+<hr>
+<br>
+<br>
+
+# Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=inkscape&logoColor=white" alt="Inkscape" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+<br>
+<br>
+<hr>
+<br>
+<br>
+
+# Project team
+| Name | Role | GitHub Account |
+| :--- | :--- | :--- |
+| Antoni P. | Team leader, Graphic designer | No Account |
+| Anna G. | Marketing specialist | No Account |
+| Filip N. | Software engineer (Software Specialist), Graphic designer | [@xVexiu](https://github.com/xVexiu) |
+| Mikołaj B. | Software engineer (Code Assistant), Graphic designer | [@miko573](https://github.com/miko573) |
+| Zofia B.| Marketing specialist | No Account |
 <br>
 <br>
 <hr>

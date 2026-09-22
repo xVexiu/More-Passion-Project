@@ -25,6 +25,35 @@ Nie chcemy mówić młodym ludziom, jak mają żyć. Chcemy pokazać im różne 
 <hr>
 <br>
 <br>
+
+# Stos technologiczny
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=inkscape&logoColor=white" alt="Inkscape" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+<br>
+<br>
+<hr>
+<br>
+<br>
+
+# Zespół projektu
+| Imię i nazwisko | Role | Konto GitHub |
+| :--- | :--- | :--- |
+| Antoni P. | Team leader, Graphic designer | No Account |
+| Anna G. | Marketing specialist | No Account |
+| Filip N. | Software engineer (Software Specialist), Graphic designer | [@xVexiu](https://github.com/xVexiu) |
+| Mikołaj B. | Software engineer (Code Assistant), Graphic designer | [@miko573](https://github.com/miko573) |
+| Zofia B.| Marketing specialist | No Account |
+<br>
+<br>
+<hr>
+<br>
+<br>
 <img src="assets/partners/zzt.png" alt="Project Partner" width="128" style="background-color: #FAFAFA; padding: 24px; border-radius: 24px">
 <br>
 <br>
