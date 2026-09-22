@@ -46,11 +46,11 @@ We don't want to tell young people how to live. We want to show them different p
 # Project team
 | Name | Role | GitHub Account |
 | :--- | :--- | :--- |
-| Antoni P. | Team leader, Graphic designer | No Account |
-| Anna G. | Marketing specialist | No Account |
-| Filip N. | Software engineer (Software Specialist), Graphic designer | [@xVexiu](https://github.com/xVexiu) |
-| Mikołaj B. | Software engineer (Code Assistant), Graphic designer | [@miko573](https://github.com/miko573) |
-| Zofia B.| Marketing specialist | No Account |
+| Antoni Pierchała | Team leader, Graphic designer | No Account |
+| Anna Głaz | Marketing specialist | No Account |
+| Filip Nowak | Software engineer (Software Specialist), Graphic designer | [@xVexiu](https://github.com/xVexiu) |
+| Mikołaj Baran | Software engineer (Code Assistant), Graphic designer | [@miko573](https://github.com/miko573) |
+| Zofia Bielecka | Marketing specialist | No Account |
 <br>
 <br>
 <hr>
