@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Mochiy+Pop+One&display=swap');
+
+:root {
+  --primary-color: #5a25f3;
+  --text-color: #121721;
+  --text-on-primary: #f8f8f8;
+  --surface-color: #f8f8f8;
+  --background-color: #ffffff;
+
+  --primary-font: 'Manrope', sans-serif;
+  --title-font: 'Mochiy Pop One', sans-serif;
+}
+
+body {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--primary-font);
+  background-color: var(--background-color);
+}
