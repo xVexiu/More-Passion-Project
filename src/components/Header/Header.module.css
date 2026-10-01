@@ -1,0 +1,13 @@
+.header {
+  display: flex;
+  height: 20dvh;
+  width: 100dvw;
+  background-color: var(--surface-color);
+}
+
+.logoContainer {
+  width: 100%;
+  height: 75%;
+  padding: 24px 0;
+  box-sizing: border-box;
+}
