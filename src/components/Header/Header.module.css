@@ -1,5 +1,6 @@
 .header {
   display: flex;
+  flex-direction: column;
   height: 20dvh;
   width: 100dvw;
   background-color: var(--surface-color);

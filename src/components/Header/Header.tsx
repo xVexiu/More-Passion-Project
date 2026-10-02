@@ -1,3 +1,4 @@
+import { Navbar } from './Navbar.tsx';
 import React from 'react';
 import styles from './Header.module.css';
 
@@ -19,6 +20,7 @@ export const Header: React.FC = () => {
           </g>
         </svg>
       </div>
+      <Navbar/>
     </header>
   );
 };
