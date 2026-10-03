@@ -20,6 +20,7 @@
     color: var(--text-color);
     font-family: var(--title-font);
     font-size: 1.25rem;
+    white-space: nowrap;
     text-decoration: none;
     transition: color 0.2s ease;
 }
@@ -28,6 +29,22 @@
 .navList a.active {
     color: var(--primary-color);
     transition: color 0.2s ease;
+}
+
+@media (max-width: 600px) {
+    .navList {
+        gap: 24px;
+    }
+
+    .navList a {
+        font-size: 1rem;
+    }
+}
+
+@media (max-height: 600px) {
+    .navList a {
+        font-size: 0.75rem;
+    }
 }
 
 .cursor {
