@@ -1,4 +1,56 @@
+.left .rotatedSvg {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.right .rotatedSvg {
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+.decorator {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 300px;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (max-width: 900px) {
+  .decorator {
+    width: 100px;
+  }
+
+  .rotatedSvg {
+    height: 100px;
+  }
+}
+
+@media (max-width: 600px) {
+  .decorator {
+    display: none;
+  }
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  right: 0;
+}
+
+.rotatedSvg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  height: 300px;
+}
+
 .header {
+  position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   height: 20dvh;
@@ -8,6 +60,8 @@
 }
 
 .logoContainer {
+  position: relative;
+  z-index: 1;
   width: 100%;
   height: 75%;
   padding: 24px 0;

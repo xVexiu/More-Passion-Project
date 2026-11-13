@@ -1,8 +1,70 @@
 .footer {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    padding: 16px;
-    background-color: var(--surface-color);
+  position: fixed;
+  overflow: hidden;
+  display: flex;
+  bottom: 0;
+  left: 0;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+  background-color: var(--surface-color);
+  z-index: 10;
+}
+
+.decorator {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 300px; /* Wysokość SVG dopasowana do wysokości stopki */
+  overflow: visible;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (max-width: 900px) {
+  .decorator {
+    width: 100px;
+  }
+
+  .rotatedSvg {
+    height: 100px;
+  }
+}
+
+@media (max-width: 600px) {
+  .decorator {
+    display: none;
+  }
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  right: 0;
+}
+
+.rotatedSvg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 300px;    /* Wysokość SVG dopasowana do wysokości stopki */
+  width: auto;
+}
+
+.left .rotatedSvg {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.right .rotatedSvg {
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
 }
