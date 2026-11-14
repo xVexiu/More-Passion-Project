@@ -11,15 +11,52 @@
 <br>
 <br>
 
-Nasz projekt powstał z myślą o każdym człowieku, który poszukuje sensu życia lub wstydzi się tego co robi. Posiadasz zainteresowania, ale nie masz z kim się nimi podzielić? Dalej poszukujesz swojej pasji i nie masz pomysłu na siebie? A może chcesz odkryć coś nowego, ale nie masz pojęcia, gdzie szukać? Jesteśmy tutaj dla ciebie!
+# **Cześć! Witamy w More Passion!**💜
 
-Tworzymy zgrany zespół, składający się z pięcioosobowej paczki znajomych ze szkoły, których połączyła wspólna misja. Każdy z nas ma swoje unikatowe pasje, które były inspiracją do stworzenia tego projektu.
+Odkrywaj. Próbuj. Inspiruj się. Znajdź swoją pasję!
 
-Zauważyliśmy, że coraz więcej osób spędza większość wolnego czasu przed ekranem telefonu. Przez to wielu młodym ludziom trudno znaleźć coś, co naprawdę ich interesuje i zachęca do działania. Często pojawia się nuda, brak motywacji, poczucie zagubienia, a nawet problemy z poznawaniem nowych osób i budowaniem relacji.
+Masz zainteresowania, ale nie masz z kim się nimi podzielić? Wciąż szukasz swojej pasji i nie wiesz, od czego zacząć? A może chcesz spróbować czegoś nowego, ale brakuje Ci odwagi lub pomysłu?
 
-Dlatego stworzyliśmy More Passion. Chcemy pokazać, że poza ekranem telefonu istnieje mnóstwo możliwości, które warto odkryć. Poprzez nasz projekt chcemy inspirować do próbowania nowych rzeczy, rozwijania swoich zainteresowań i wychodzenia ze swojej strefy komfortu. Wierzymy, że każdy może znaleźć coś, co go wciągnie, da mu energię do działania i pozwoli poznać ludzi o podobnych zainteresowaniach.
+Świetnie trafiłeś! More Passion to miejsce stworzone właśnie dla Ciebie.
 
-Nie chcemy mówić młodym ludziom, jak mają żyć. Chcemy pokazać im różne możliwości i udowodnić, że jedna pasja może zmienić naprawdę wiele.
+Wierzymy, że każdy ma w sobie potencjał, który czasem potrzebuje tylko małej iskry, aby się rozwinąć. Chcemy pomóc Ci odkrywać nowe możliwości, poznawać inspirujących ludzi i znaleźć coś, co naprawdę sprawia Ci radość.
+
+
+# **Kim jesteśmy?**
+
+Jesteśmy szustką znajomych ze szkoły, których połączyła wspólna misja – inspirowanie młodych ludzi do odkrywania i rozwijania swoich pasji.
+
+Każdy z nas jest inny, ma własne zainteresowania, marzenia i pomysły na życie. To właśnie nasze różnice i zamiłowanie do tego, co robimy, zainspirowały nas do stworzenia More Passion – projektu społecznego realizowanego w ramach olimpiady Zwolnieni z Teorii.
+
+Chcemy dzielić się z Wami naszą energią i pokazywać, że pasja nie musi być czymś niezwykłym. Najważniejsze, aby dawała radość i motywację do działania.
+
+
+# **Dlaczego powstało More Passion?**
+
+Zauważyliśmy, że coraz więcej młodych ludzi spędza swój wolny czas przed ekranami telefonów, często zapominając o możliwościach, jakie oferuje świat poza nimi.
+
+Nuda, brak motywacji, trudności w nawiązywaniu nowych znajomości czy poczucie zagubienia to problemy, z którymi mierzy się wielu naszych rówieśników.
+
+Nie każdy od razu wie, co chce robić w życiu – i to jest całkowicie normalne!
+
+Właśnie dlatego powstało **More Passion**. Chcemy pokazać, że odkrywanie własnych zainteresowań może być niesamowitą przygodą, a czasem wystarczy jeden mały krok, aby znaleźć coś, co odmieni naszą codzienność.
+
+
+ # **Nasza misja**
+
+Naszym celem jest zachęcanie młodych ludzi do próbowania nowych rzeczy, rozwijania zainteresowań, przełamywania własnych barier i budowania relacji z osobami, które podzielają ich pasje.
+
+Nie chcemy mówić Ci, jak masz żyć ani kim powinieneś zostać. Chcemy pokazywać możliwości, inspirować i udowadniać, że każdy może znaleźć coś dla siebie.
+
+Nie musisz być w czymś najlepszy, aby czerpać z tego radość. Nie musisz też od razu wiedzieć, co jest Twoją pasją. Najważniejsze to dać sobie szansę i zacząć odkrywać.
+
+# **Twoja pasja może zacząć się właśnie tutaj!**
+
+Nie bój się próbować, popełniać błędów i wychodzić poza swoją strefę komfortu. Być może coś, czego jeszcze nigdy nie robiłeś, stanie się Twoim największym zainteresowaniem.
+
+Dołącz do świata **More Passion** i przekonaj się, ile możliwości czeka na Ciebie poza ekranem telefonu! 💜
+
+**More Passion** – więcej pasji, więcej możliwości, więcej życia!.
 <br>
 <br>
 <hr>
@@ -50,6 +87,7 @@ Nie chcemy mówić młodym ludziom, jak mają żyć. Chcemy pokazać im różne 
 | Filip Nowak | Software engineer (Software Specialist), Graphic designer | [@xVexiu](https://github.com/xVexiu) |
 | Mikołaj Baran | Software engineer (Code Assistant), Graphic designer | [@miko573](https://github.com/miko573) |
 | Zofia Bielecka | Marketing specialist | No Account |
+| Wiktor Żak | Film Editor | [@Wixxx511](https://github.com/Wixxx511) |
 <br>
 <br>
 <hr>
