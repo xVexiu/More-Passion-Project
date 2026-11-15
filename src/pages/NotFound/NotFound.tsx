@@ -3,9 +3,9 @@ import styles from './NotFound.module.css';
 
 export const NotFound = () => {
     useEffect(() => {
-        document.title = '404 - Strona nie znaleziona';
+        document.title = 'More Passion - Strona nie znaleziona';
     }, []);
-    
+
   return (
     <div className={styles.notFound}>
         <h1>404 - Strona nie znaleziona</h1>
