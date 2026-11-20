@@ -1,7 +1,9 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { useEffect } from 'react';
 import { Layout } from './Layout';
 import { Home } from './pages/Home/Home';
-import { useEffect } from 'react';
+import { About } from './pages/About/About';
+import { Contact } from './pages/Contact/Contact';
 import { NotFound } from './pages/NotFound/NotFound';
 
 function App() {
@@ -34,6 +36,8 @@ function App() {
         <Routes>
           <Route element={<Layout />}>
             <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
           </Route>
           <Route>
             <Route path="*" element={<NotFound />} />
