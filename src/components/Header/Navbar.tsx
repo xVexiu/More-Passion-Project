@@ -1,8 +1,9 @@
 import React, { useState, useRef, useEffect } from 'react';
 import styles from './Navbar.module.css';
+import { NavLink, useLocation } from 'react-router-dom';
 
 export const Navbar: React.FC = () => {
-  const [activePath, setActivePath] = useState('/');
+  const location = useLocation();
   const navListRef = useRef<HTMLUListElement>(null);
   const [cursor, setCursor] = useState({ left: 0, width: 0, opacity: 0 });
 
@@ -29,47 +30,35 @@ export const Navbar: React.FC = () => {
     updateCursor();
     window.addEventListener('resize', updateCursor);
     return () => window.removeEventListener('resize', updateCursor);
-  }, [activePath]);
+  }, [location.pathname]);
 
   return (
     <nav className={styles.navbar}>
       <ul className={styles.navList} ref={navListRef}>
         <li>
-          <a
-            href="/"
-            className={activePath === '/' ? styles.active : ''}
-            onClick={(e) => {
-              e.preventDefault();
-              setActivePath('/');
-            }}
-          >
-            Strona Główna
-          </a>
-        </li>
-        <li>
-          <a
-            href="/about"
-            className={activePath === '/about' ? styles.active : ''}
-            onClick={(e) => {
-              e.preventDefault();
-              setActivePath('/about');
-            }}
-          >
-            O Nas
-          </a>
-        </li>
-        <li>
-          <a
-            href="/contact"
-            className={activePath === '/contact' ? styles.active : ''}
-            onClick={(e) => {
-              e.preventDefault();
-              setActivePath('/contact');
-            }}
-          >
-            Kontakt
-          </a>
-        </li>
+        <NavLink 
+          to="/" 
+          className={({ isActive }) => (isActive ? styles.active : '')}
+        >
+          Strona Główna
+        </NavLink>
+      </li>
+      <li>
+        <NavLink 
+          to="/about" 
+          className={({ isActive }) => (isActive ? styles.active : '')}
+        >
+          O Nas
+        </NavLink>
+      </li>
+      <li>
+        <NavLink 
+          to="/contact" 
+          className={({ isActive }) => (isActive ? styles.active : '')}
+        >
+          Kontakt
+        </NavLink>
+      </li>
 
         <span
           className={styles.cursor}
