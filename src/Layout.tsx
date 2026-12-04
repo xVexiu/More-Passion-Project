@@ -4,12 +4,12 @@ import { Footer } from './components/Footer/Footer';
 
 export const Layout = () => {
   return (
-    <>
+    <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
       <Header />
-      <main>
+      <main style={{ flex: '1 0 auto' }}>
         <Outlet />
       </main>
       <Footer />
-    </>
+    </div>
   );
 };
