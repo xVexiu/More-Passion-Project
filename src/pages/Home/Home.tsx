@@ -1,3 +1,5 @@
+import { sportEvents } from '../../data/sportEvents'
+import { EventCard } from '../../components/EventCard/EventCard';
 import { useEffect } from 'react';
 import styles from './Home.module.css';
 
@@ -11,7 +13,11 @@ export const Home = () => {
             <section>
                 <h1>Zblizajace sie wydarzenia sportowe</h1>
                 <div>
-                    <p>Brak nadchodzacych wydarzen.</p>
+                    <div className={styles.eventsList}>
+                        {sportEvents.map((event) => (
+                            <EventCard key={event.id} event={event} />
+                        ))}
+                    </div>
                 </div>
             </section>
             <hr/>
