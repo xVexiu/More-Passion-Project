@@ -1,13 +1,11 @@
-*, *:before, *:after {
-    box-sizing: border-box;
-}
-
 .eventCard {
     background-color: var(--surface-color);
     display: flex;
     flex-direction: row;
     align-items: stretch;
     justify-content: center;
+    width: 100%;
+    min-width: 0;
     border-radius: 32px;
     box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.2);
 }
@@ -15,6 +13,7 @@
 .eventImageWrapper {
     position: relative;
     flex: 0 0 25%;
+    min-width: 0;
     overflow: hidden;
     align-self: stretch;
     min-height: 220px;
@@ -32,62 +31,83 @@
 }
 
 .eventDetails {
-    width: 75%;
+    flex: 1;
+    min-width: 0;
     display: flex;
     flex-direction: column;
     padding: 32px;
-    gap: 32px;
+    gap: 24px;
 }
 
 .heading {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     font-family: var(--title-font);
     font-size: 1.5rem;
-    display: flex;
     align-items: center;
-    gap: 32px;
+    gap: 16px 24px;
+    min-width: 0;
 }
 
 .heading img {
     height: 3rem;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.eventTitle {
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.eventDescription {
+    margin: 0;
+    min-width: 0;
+    line-height: 1.55;
 }
 
 .additionalInformations {
     display: flex;
     flex-direction: row;
-    gap: 16px;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    min-width: 0;
 }
 
 .additionalInformations p {
+    margin: 0;
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 8px;
     font-size: 1rem;
+    min-width: 0;
 }
 
 .additionalInformations p svg {
     display: inline-flex;
     align-items: center;
+    flex-shrink: 0;
     height: 1.5rem;
     width: 1.5rem;
     fill: var(--primary-color);
 }
 
 .eventLink {
-    padding: 12px 64px;
+    padding: 12px 36px;
     background-color: var(--primary-color);
     text-decoration: none;
     color: var(--text-on-primary);
     font-weight: 700;
     border-radius: 999px;
     cursor: pointer;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     flex-direction: row;
-    gap: 16px;
+    gap: 12px;
     box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.2);
     transition-duration: 200ms;
     width: fit-content;
@@ -101,8 +121,9 @@
 
 .eventLink span {
     background-color: var(--text-on-primary);
-    width: 32px;
-    height: 32px;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
     -webkit-mask-repeat: no-repeat;
     mask-repeat: no-repeat;
     -webkit-mask-size: contain;
@@ -121,6 +142,9 @@
         width: 100%;
         height: 220px;
         border-radius: 32px 32px 0 0;
+    }
+
+    .eventImageWrapper img {
         -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
         mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
     }
@@ -128,8 +152,37 @@
     .eventDetails {
         width: 100%;
     }
+}
+
+@media (max-width: 768px) {
+    .eventCard,
+    .eventImageWrapper {
+        border-radius: 24px;
+    }
+
+    .eventImageWrapper {
+        height: 180px;
+        min-height: 180px;
+        border-radius: 24px 24px 0 0;
+    }
+
+    .eventDetails {
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .heading {
+        font-size: 1.2rem;
+        gap: 12px;
+    }
+
+    .heading img {
+        height: 2.25rem;
+    }
 
     .eventLink {
-        width: auto;
+        width: 100%;
+        padding: 12px 20px;
+        font-size: 0.95rem;
     }
 }

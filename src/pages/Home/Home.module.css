@@ -1,42 +1,22 @@
-hr {
-    border: none;
-    height: 8px;
-    border-radius: 4px;
-    width: 80%;
-    background-color: var(--primary-color);
-}
-
-h1 {
-    font-family: var(--title-font);
-    font-size: 2rem;
-    color: var(--text-color);
-}
-
-section {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 64px 32px;
-    font-size: 1.5rem;
-    color: var(--text-color);
-}
-
 .reportMistakesContent {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: clamp(300px, 80dvw, 1000px);
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
 }
 
 .buttonsContainer {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 64px;
+    gap: 24px 64px;
     margin-top: 32px;
+    width: 100%;
 }
 
 .button {
@@ -45,15 +25,17 @@ section {
     justify-content: center;
     background-color: var(--primary-color);
     color: var(--text-on-primary);
+    font-size: 1.125rem;
     font-weight: 700;
     border: none;
-    padding: 12px 64px;
+    padding: 12px 40px;
     border-radius: 999px;
-    gap: 16px;
+    gap: 12px;
     text-decoration: none;
     cursor: pointer;
     box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.2);
     transition-duration: 200ms;
+    max-width: 100%;
 }
 
 .button:hover {
@@ -62,8 +44,9 @@ section {
 }
 
 .buttonIcon {
-    width: 32px;
-    height: 32px;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
 }
 
 .buttonIcon path {
@@ -74,4 +57,25 @@ section {
     display: flex;
     flex-direction: column;
     gap: 32px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+@media (max-width: 768px) {
+    .buttonsContainer {
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 24px;
+    }
+
+    .button {
+        width: 100%;
+        max-width: 340px;
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+
+    .eventsList {
+        gap: 20px;
+    }
 }

@@ -11,11 +11,65 @@
   --title-font: 'Mochiy Pop One', sans-serif;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
 body {
   margin: 0;
   padding: 0;
   min-height: 100%;
+  overflow-x: clip;
   color: var(--text-color);
   font-family: var(--primary-font);
   background-color: var(--background-color);
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 64px 32px;
+  font-size: 1.5rem;
+  color: var(--text-color);
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-family: var(--title-font);
+  font-size: 2rem;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--text-color);
+}
+
+hr {
+  border: none;
+  height: 8px;
+  border-radius: 4px;
+  width: min(80%, 1000px);
+  margin: 0 auto;
+  background-color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 40px 16px;
+    font-size: 1.125rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+  }
+
+  hr {
+    width: 90%;
+    height: 6px;
+  }
 }

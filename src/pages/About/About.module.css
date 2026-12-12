@@ -1,40 +1,30 @@
-hr {
-    border: none;
-    height: 8px;
-    border-radius: 4px;
-    width: 80%;
-    background-color: var(--primary-color);
-}
-
-h1 {
-    font-family: var(--title-font);
-    font-size: 2rem;
-    color: var(--text-color);
-}
-
-section {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 64px 32px;
-    font-size: 1.5rem;
-    color: var(--text-color);
-}
-
 .projectDescription {
-    width: clamp(300px, 80%, 80%);
+    width: 100%;
+    max-width: 900px;
+    line-height: 1.65;
+    text-align: left;
 }
 
 .teamList {
     display: grid;
-    grid-template-columns: repeat(2, minmax(300px, 1fr));
+    grid-template-columns: 1fr;
     gap: 32px;
-    width: 80vw;
+    width: 100%;
+    max-width: 1200px;
 }
 
-@media (max-width: 2400px) {
+@media (min-width: 1024px) {
     .teamList {
-        grid-template-columns: repeat(1, minmax(300px, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .projectDescription {
+        line-height: 1.55;
+    }
+
+    .teamList {
+        gap: 20px;
     }
 }
