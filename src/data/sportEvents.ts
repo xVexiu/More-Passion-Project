@@ -1,45 +1,164 @@
-export interface EventItem {
-    id: string;
-    title: string;
-    description: string;
-    date: string;
-    logo: string;
-    category: string;
-    location: string;
-    image: string;
-    linkText: string;
-    linkUrl: string;
-    platformLogo: string;
+export interface SportEvent {
+  id: string;
+  title: string;
+  description: string;
+  date: string;
+  logo: string;
+  location: string;
+  category: string;
+  image: string;
+  linkText: string;
+  linkUrl: string;
+  platformLogo: string;
 }
 
-import redbullLogo from '../assets/sportEventLogos/redbull.svg';
-import dakarLogo from '../assets/sportEventLogos/dakar.svg';
+export const SPORT_EVENTS_SHEET_CSV_URL =
+  "https://docs.google.com/spreadsheets/d/e/2PACX-1vTVO21mcn-j-JdYNDuGeIA_iMPz36SSuVZN0jrMHx8u8tpyDLlzkC771Gm5A1C5eGsmrDiocE4YFXR1/pub?output=csv";
 
-export const sportEvents: EventItem[] = [
-    {
-    id: '1',
-    title: 'Redbull Rampage 2026',
-    description: 'Najbardziej prestiżowe i ekstremalne zawody freeride’owe na rowerach górskich w Utah.',
-    date: '8-10 paź. 2026',
-    location: 'Virgin, Utah, USA',
-    logo: 'https://www.pngplay.com/wp-content/uploads/15/Red-Bull-Logo-PNG-Clipart-Background.png',
-    category: 'Rower',
-    image: 'https://img.redbull.com/images/c_crop,x_0,y_0,h_864,w_1920/c_fill,w_1950,h_878/q_auto,f_webp/redbullcom/2026/7/21/zm0y7cefjo4gfzvbzbec/red-bull-rampage',
-    linkText: 'Zobacz na Redbull.tv',
-    linkUrl: 'https://www.redbull.com',
-    platformLogo: redbullLogo,
-  },
-  {
-    id: '2',
-    title: 'Rajd Dakar 2027',
-    description: 'Legendarny rajd terenowy gromadzący najlepszych kierowców motocykli, quadów i samochodów.',
-    date: 'Styczeń 2027',
-    logo: 'https://cdn.freebiesupply.com/logos/large/2x/dakar-rally-1-logo-png-transparent.png',
-    location: 'Arabia Saudyjska',
-    category: 'Motocykl, Quad',
-    image: 'https://img.aso.fr/core_app/img-motorSports-dak-jpg/20260111dak3006-jennif-2cbd/206825/0:0,1200:800-1000-0-70/0351d',
-    linkText: 'Zobacz na Dakar.com',
-    linkUrl: 'https://www.dakar.com',
-    platformLogo: dakarLogo,
-  },
-];
+const POLISH_MONTHS: Record<string, number> = {
+  sty: 0,
+  lut: 1,
+  mar: 2,
+  kwi: 3,
+  maj: 4,
+  cze: 5,
+  lip: 6,
+  sie: 7,
+  wrz: 8,
+  paz: 9,
+  paź: 9,
+  lis: 10,
+  gru: 11,
+};
+
+function resolveAssetPath(value: string): string {
+  if (!value) return "";
+  if (value.startsWith("http://") || value.startsWith("https://")) {
+    return value;
+  }
+  return `${import.meta.env.BASE_URL}sportEventLogos/${value}`;
+}
+
+function parseCsvLine(line: string): string[] {
+  const result: string[] = [];
+  let current = "";
+  let inQuotes = false;
+
+  for (let i = 0; i < line.length; i++) {
+    const char = line[i];
+
+    if (char === '"') {
+      if (inQuotes && line[i + 1] === '"') {
+        current += '"';
+        i++;
+      } else {
+        inQuotes = !inQuotes;
+      }
+    } else if (char === "," && !inQuotes) {
+      result.push(current.trim());
+      current = "";
+    } else {
+      current += char;
+    }
+  }
+
+  result.push(current.trim());
+  return result;
+}
+
+function parsePolishDate(dateStr: string): Date | null {
+  const cleaned = dateStr.trim().toLowerCase().replace(/\s+/g, " ");
+  const parts = cleaned.split(" ");
+  if (parts.length !== 3) return null;
+
+  const day = Number(parts[0]);
+  const monthKey = parts[1].replace(/\.$/, "");
+  const year = Number(parts[2]);
+
+  const monthIndex = POLISH_MONTHS[monthKey];
+  if (
+    !Number.isInteger(day) ||
+    !Number.isInteger(year) ||
+    monthIndex === undefined ||
+    day < 1 ||
+    day > 31
+  ) {
+    return null;
+  }
+
+  const parsed = new Date(year, monthIndex, day);
+  if (
+    parsed.getFullYear() !== year ||
+    parsed.getMonth() !== monthIndex ||
+    parsed.getDate() !== day
+  ) {
+    return null;
+  }
+
+  return parsed;
+}
+
+export function getUpcomingSportEvents(
+  events: SportEvent[],
+  limit = 3
+): SportEvent[] {
+  const todayStart = new Date();
+  todayStart.setHours(0, 0, 0, 0);
+  const nowMs = todayStart.getTime();
+
+  return events
+    .map((event) => {
+      const dateObj = parsePolishDate(event.date);
+      return {
+        event,
+        time: dateObj ? dateObj.getTime() : Number.POSITIVE_INFINITY,
+      };
+    })
+    .filter((item) => item.time >= nowMs && Number.isFinite(item.time))
+    .sort((a, b) => a.time - b.time)
+    .slice(0, limit)
+    .map((item) => item.event);
+}
+
+export async function fetchSportEvents(): Promise<SportEvent[]> {
+  try {
+    const response = await fetch(SPORT_EVENTS_SHEET_CSV_URL);
+    if (!response.ok) {
+      throw new Error(`Błąd HTTP: ${response.status}`);
+    }
+
+    const csvText = await response.text();
+    const lines = csvText.split(/\r?\n/).filter((line) => line.trim() !== "");
+    if (lines.length < 2) {
+      return [];
+    }
+
+    const headers = parseCsvLine(lines[0]);
+
+    return lines.slice(1).map((line) => {
+      const values = parseCsvLine(line);
+      const entry: Record<string, string> = {};
+
+      headers.forEach((header, index) => {
+        entry[header] = values[index] ?? "";
+      });
+
+      return {
+        id: entry.id,
+        title: entry.title,
+        description: entry.description,
+        date: entry.date,
+        logo: resolveAssetPath(entry.logo),
+        location: entry.location,
+        category: entry.category,
+        image: resolveAssetPath(entry.image),
+        linkText: entry.linkText,
+        linkUrl: entry.linkUrl,
+        platformLogo: resolveAssetPath(entry.platformLogo),
+      };
+    });
+  } catch (error) {
+    console.error("Nie udało się pobrać wydarzeń z Google Sheets:", error);
+    return [];
+  }
+}
