@@ -1,20 +1,39 @@
-import type { EventItem } from '../../data/sportEvents';
+import type { SportEvent } from '../../data/sportEvents';
 import styles from './EventCard.module.css';
 
 interface EventCardProps {
-    event: EventItem;
+    event: SportEvent;
 }
 
 export const EventCard = ({ event }: EventCardProps) => {
     return (
         <div className={styles.eventCard}>
-            <div className={styles.eventImageWrapper}>
-                <img src={event.image} alt={event.title}/>
-                <div className={styles.gradientOverlay}></div>
-            </div>
+            {event.image && (
+                <div className={styles.eventImageWrapper}>
+                    <img
+                        src={event.image}
+                        alt={event.title}
+                        onError={(e) => {
+                            const wrapper = e.currentTarget.parentElement;
+                            if (wrapper) {
+                                wrapper.style.display = 'none';
+                            }
+                        }}
+                    />
+                    <div className={styles.gradientOverlay}></div>
+                </div>
+            )}
             <div className={styles.eventDetails}>
                 <div className={styles.heading}>
-                    <img src={event.logo} alt="Logo" />
+                    {event.logo && (
+                        <img
+                            src={event.logo}
+                            alt={`Logo ${event.title}`}
+                            onError={(e) => {
+                                e.currentTarget.style.display = 'none';
+                            }}
+                        />
+                    )}
                     <h2 className={styles.eventTitle}>{event.title}</h2>
                 </div>
                 <p className={styles.eventDescription}>{event.description}</p>
@@ -39,18 +58,20 @@ export const EventCard = ({ event }: EventCardProps) => {
                     </p>
                 </div>
                 <a href={event.linkUrl} target="_blank" rel="noopener noreferrer" className={styles.eventLink}>
-                    <span
-                        className={styles.eventLogoMask}
-                        role="img"
-                        aria-label={event.title}
-                        style={{
-                            WebkitMaskImage: `url("${event.platformLogo}")`,
-                            maskImage: `url("${event.platformLogo}")`,
-                        }}
-                    />
+                    {event.platformLogo && (
+                        <span
+                            className={styles.eventLogoMask}
+                            role="img"
+                            aria-label={event.title}
+                            style={{
+                                WebkitMaskImage: `url("${event.platformLogo}")`,
+                                maskImage: `url("${event.platformLogo}")`,
+                            }}
+                        />
+                    )}
                     {event.linkText}
                 </a>
             </div>
         </div>
     );
-}
+};

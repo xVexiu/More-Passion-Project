@@ -90,7 +90,8 @@
     gap: 16px;
     box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.2);
     transition-duration: 200ms;
-    width: 512px;
+    width: fit-content;
+    max-width: 100%;
 }
 
 .eventLink:hover {
