@@ -66,3 +66,8 @@
   z-index: 1;
   text-align: center;
 }
+
+.content p a {
+  color: var(--primary-color);
+  text-decoration: none;
+}

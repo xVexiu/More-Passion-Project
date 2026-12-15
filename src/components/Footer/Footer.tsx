@@ -22,6 +22,7 @@ export const Footer: React.FC = () => {
       {/* Main content */}
       <div className={styles.content}>
         <p>Copyright &copy; {new Date().getFullYear()} by More Passion. All rights reserved</p>
+        <p>Strona zaprojektowana i wykonana przez <a href="https://github.com/xVexiu" target="_blank" rel="noopener noreferrer">~xVexiu</a></p>
         <p>v{version}</p>
       </div>
     </footer>
