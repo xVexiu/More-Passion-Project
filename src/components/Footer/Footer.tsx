@@ -1,5 +1,6 @@
 import React from 'react';
 import styles from './Footer.module.css';
+import { version } from '../../../package.json';
 
 const SideDecorationSvg = (
     <svg className={styles.rotatedSvg} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
@@ -20,7 +21,8 @@ export const Footer: React.FC = () => {
       </div>
       {/* Main content */}
       <div className={styles.content}>
-        <p>Copyright &copy; {new Date().getFullYear()} by More Passion. All rights reserved.</p>
+        <p>Copyright &copy; {new Date().getFullYear()} by More Passion. All rights reserved</p>
+        <p>v{version}</p>
       </div>
     </footer>
   );
