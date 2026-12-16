@@ -1,6 +1,6 @@
 .projectDescription {
     width: 100%;
-    max-width: 900px;
+    max-width: 1200px;
     line-height: 1.65;
     text-align: left;
 }
@@ -10,7 +10,7 @@
     grid-template-columns: 1fr;
     gap: 32px;
     width: 100%;
-    max-width: 1200px;
+    max-width: 2400px;
 }
 
 @media (min-width: 1024px) {
