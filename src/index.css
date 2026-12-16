@@ -52,7 +52,7 @@ hr {
   border: none;
   height: 8px;
   border-radius: 4px;
-  width: min(80%, 1000px);
+  width: min(80%, 2400px);
   margin: 0 auto;
   background-color: var(--primary-color);
 }
