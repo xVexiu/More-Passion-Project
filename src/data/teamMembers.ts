@@ -19,7 +19,7 @@ export const teamMembers: TeamMember[] = [
         id: '1',
         name: 'Antek',
         role: 'Lider',
-        description: '(brak opisu)',
+        description: 'Cześć, jestem Antek! Moją pasją jest sport, a szczególnie gra w siatkówkę, która uczy mnie współpracy i daje mnóstwo pozytywnej energii. Oprócz tego jestem czynnym harcerzem. Uwielbiam wyjazdy, działanie w grupie i ciągłe sprawdzanie się w nowych sytuacjach. Zarówno na boisku, jak i w harcerstwie najbardziej cenię dobrą atmosferę, zaangażowanie i wzajemne wsparcie. W wolnym czasie chętnie spędzam czas aktywnie, a nowe wyzwania traktuję jako świetną okazję do rozwoju i realizowania kolejnych pomysłów!',
         image: antekImage,
         instagramUrl: 'https://www.instagram.com/antonipie_/',
     },
@@ -52,7 +52,7 @@ export const teamMembers: TeamMember[] = [
         id: '5',
         name: 'Filip',
         role: 'Programista',
-        description: '(brak opisu)',
+        description: 'Cześć, jestem Filip! Moją pasją jest jazda na rowerze w stylu freeride. Wykonywanie różnych rotacji w locie daje mi mnóstwo radości, a każdy skok to dla mnie świetny sprawdzian. Zimą jeżdżę również na snowboardzie, żeby nie tracić formy poza sezonem. Do tego regularnie chodzę na siłownię, co pomaga mi budować siłę na kolejne wyjazdy. Aktywność fizyczna to dla mnie najlepszy sposób na spędzanie wolnego czasu i ciągły rozwój!',
         image: filipImage,
         instagramUrl: 'https://www.instagram.com/xv3x1u/'
     },
@@ -60,7 +60,7 @@ export const teamMembers: TeamMember[] = [
         id: '6',
         name: 'Wiktor',
         role: 'Montażysta',
-        description: '(brak opisu)',
+        description: 'Cześć, jestem Wiktor. Uwielbiam jeździć na rowerze w stylu freeride. To dla mnie świetna dawka adrenaliny i odskocznia od pędu świata. Oprócz tego kocham muzykę: od pięciu lat gram na perkusji, a od dwóch lat także na gitarze elektrycznej. Jeżdżę też na nartach, robię to już od dziesięciu lat. Ruch i granie sprawiają mi ogromną przyjemność i są moją ulubioną alternatywą spędzania wolnego czasu.',
         image: wiktorImage,
         instagramUrl: 'https://www.instagram.com/wikt0rek_pv/'
     }
